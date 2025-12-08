@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+   <title>Layout 4</title>
+   <meta charset="UTF-8">
+<style>
+*{
+   margin:0px;
+   padding:0px;
+   box-sizing:border-box;
+   font-family:arial
+}
+#parent1{
+   width:100%;
+   min-height:40px;
+   display:flex;
+   background-color:lightgrey;
+   gap:1000px;
+}
+.child{
+   min-height:40px;
+   line-height:40px;
+   padding:10px;
+}
+.parent2{
+   margin-top:10px;
+   width:100%;
+   min-height:110px;
+   display:flex;
+   gap:40px;
+}
+.childbox{
+   width:40%;
+   background-color:lightgrey;
+}
+#parent3{
+   width:100%;
+   min-height:220px;
+   display:flex;
+   gap:10px;
+   margin-top:10px;
+ }
+#b1div{
+   width:33%;
+   background-color:lightgrey;
+   min-height:220px;
+   line-height:220px;
+   text-align:center;
+ }
+#b2div{
+   width:33%;
+   background-color:lightgrey;
+   min-height:220px;
+   line-height:220px;
+   text-align:center;
+ }
+#b3div{
+   width:34%;
+   background-color:lightgrey;
+   min-height:220px;
+   line-height:220px;
+   text-align:center;
+ }
+
+#footerdiv{
+   margin-top:10px;
+   background-color:lightgrey;
+   text-align:center;
+   min-height:50px;
+   line-height:50px;
+}
+#main{
+   width:90%;
+   margin:auto
+}
+</style>
+</head>
+<body>
+   <div id="main">
+   <div id="parent1">
+      <div class="child"> Logo </div>
+      <div class="child"> Navigation </div> 
+   </div> 
+   <div class="parent2">
+      <div class="childbox"></div>
+      <div class="childbox"></div>
+      <div class="childbox"></div>
+      <div class="childbox"></div>
+   </div>
+      <div class="parent2">
+      <div class="childbox"></div>
+      <div class="childbox"></div>
+      <div class="childbox"></div>
+      <div class="childbox"></div>
+   </div>
+   <div class="parent2">
+      <div class="childbox"></div>
+      <div class="childbox"></div>
+      <div class="childbox"></div>
+      <div class="childbox"></div>
+   </div>
+   <div class="parent2">
+      <div class="childbox"></div>
+      <div class="childbox"></div>
+      <div class="childbox"></div>
+      <div class="childbox"></div>
+   </div>
+   <div id = "parent3">
+     <div id = "b1div"> Box1 </div>
+     <div id = "b2div"> Box2 </div>
+     <div id = "b2div"> Box3 </div>
+   </div>
+   <div id="footerdiv"> Footer </div>
+   </div>
+</body>
+</html>

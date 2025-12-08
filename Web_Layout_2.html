@@ -1,0 +1,81 @@
+<!doctype html> 
+<html lang = "en">
+<head>
+  <title>Layout 3</title>
+  <meta charset = "UTF-8">
+<style>  
+*{
+   margin:0px;
+   padding:0px;
+   box-sizing:border-box;
+   font-family:arial-black;
+ } 
+#logodiv{
+   width:100%;
+   background-color:lightgrey;
+   min-height:60px;
+   line-height:60px;
+   padding-left:20px;
+   margin-bottom:10px;
+ }
+#parent1{
+   width:100%;
+   min-height:700px;
+   display:flex;
+   gap:50px;
+ }
+#parent2{ 
+   width:40%;
+   min-height:700px;
+ }
+#parent3{
+   width:60%;
+   min-height:700px;
+ }
+#headbandiv{
+  width:100%;
+  background-color:lightgrey;
+  min-height:250px;
+  line-height:250px;
+  text-align:center;
+ }
+#bodydiv{
+  width:100%;
+  background-color:lightgrey;
+  min-height:440px;
+  line-height:440px;
+  text-align:center;
+  margin-top:10px;
+}
+#footerdiv{
+  width:100%;
+  background-color:lightgrey;
+  min-height:50px;
+  line-height:50px;
+  text-align:center;
+  margin-top:10px;
+}
+#main{
+  width:90%;
+  margin:auto;
+ }
+
+</style>
+</head>
+<body>
+   <div id = "main">
+   <div id = "logodiv"> Logo </div>
+   <div id = "parent1">
+     <div id = "parent2">
+         <div> Side Bar </div>
+         <div> Navigation </div>
+     </div>
+     <div id = "parent3">
+         <div id = "headbandiv"> Header/Banner </div>
+         <div id = "bodydiv"> Body Area </div>
+     </div>
+   </div>
+   <div id  = "footerdiv"> Footer </div>
+</body>
+</html>
+
