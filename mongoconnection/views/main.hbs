@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>{{message}}</h1>
+    <h2> create the data</h2>
+    <form action = "/store_book" method="post">
+        Title: <input type="text" name="title">
+        Author:
+        <input type="text" name="author">
+        <input type="submit" value="insert">
+    </form>
+    <ul>
+        {{#each mydata}}
+           <li>{{this.title}} - {{this.author}}
+           <a href="/edit/{{this._id}}">Edit</a>
+           <a href="/delete/{{this._id}}" onClick="return confirm('Are you sure?')">Delete</a>
+           </li>
+        {{/each}} 
+    </ul>
+</body>
+</html>
